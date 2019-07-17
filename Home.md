@@ -1,0 +1,76 @@
+## Welcome to MTFPlus wiki! Here you may find out info about the plugin and example classes some users and I contributed. Feel free to contribute your own classes by any means!
+
+## Info about the plugin
+
+**Q: Hey can I use DamagePerc-**
+
+A: Yes. You can even publish a plugin that uses it on every single role. Just mention you took it from me, even if it's somewhere a little bit hidden in the README.MD. Has a CC-BY-SA license so don't try anything sketchy.
+
+**Q: It doesn't load any class!**
+
+A: Make sure every single class is in the MTFplus folder that was generated.
+
+Cool, no more questions? If you have any, shot me a DM or just post it in plugin-bugs or plugin-support in the [Smod2 Discord](https://discord.gg/8nvmMTr)
+
+# Example classes
+
+`medic.txt` *by RogerFK (but literally everybody thought of this one hehe)*
+```yaml
+Inventory: SENIOR_GUARD_KEYCARD, P90, RADIO, DISARMER, MEDKIT, MEDKIT, MEDKIT, MEDKIT
+Max: 2
+Probability: 80
+```
+`Demoman.txt` *by RogerFK*
+```yaml
+Inventory: SENIOR_GUARD_KEYCARD, P90, RADIO, DISARMER, FRAG_GRENADE, FRAG_GRENADE, FRAG_GRENADE, FLASHBANG
+Probability: 50
+Broadcast: Time to blow up the <s>Facility</s> SCPs!
+HP: 130
+```
+`Debugger` *by RogerFK*
+```yaml
+Inventory: MTF_COMMANDER_KEYCARD, MP4, RADIO, MEDKIT, WEAPON_MANAGER_TABLET, WEAPON_MANAGER_TABLET, WEAPON_MANAGER_TABLET, WEAPON_MANAGER_TABLET
+Probability: 100
+Broadcast: Use your tablets to re-contain SCP-079!
+```
+
+## ItemManager classes (REQUIRES ITEMMANAGER)
+
+`Shotgun-Heavy` *by RogerFK, inspired by Reddking* (needs [HS8](https://github.com/Androxanik/HS8))
+```yaml
+Inventory: MTF_LIEUTENANT_KEYCARD, IM:101, LOGICER, RADIO, MEDKIT, MEDKIT, FLASHBANG, FLASHBANG
+Role: NTF_LIEUTENANT
+Probability: 30
+Broadcast: You are the <b><color=#e07b7b>Heavy</color></b>. The MP7 you carry is a shotgun, and you have more <color=#00c828>HP</color>.
+Ammo5: 200
+Ammo7: 200
+Ammo9: 500
+HP: 240
+```
+`Defib-Med` *by RogerFK* (needs [Defibrillator](https://github.com/galaxy119/Defibrillator))
+```yaml
+Inventory: SENIOR_GUARD_KEYCARD, P90, RADIO, DISARMER, MEDKIT, MEDKIT, IM:106, IM:106
+Role: NTF_LIEUTENANT
+Probability: 40
+Broadcast: You are the <b><color=#e07b7b>Medic</color></b>. The tablets you carry are defibrillators, and you have more HP
+HP: 150
+```
+`Epic-Grenadier` *by RogerFK* (needs [this GrenadeLauncher](https://github.com/galaxy119/GrenadeLauncher/releases))
+```yaml
+Inventory: SENIOR_GUARD_KEYCARD, IM:107, COM15, RADIO, MEDKIT, MEDKIT, FRAG_GRENADE, FRAG_GRENADE
+Role: NTF_LIEUTENANT
+Probability: 40
+Broadcast: You are the <b><color=#e07b7b>Grenadier</color></b>. Your primary weapon is a Grenade Launcher, and you have more HP.
+HP: 150
+```
+`Specialist.txt` *by RogerFK* (needs [TranqGun](https://github.com/galaxy119/SCP-TranquilizerGun))
+```yaml
+Inventory: MTF_COMMANDER_KEYCARD, E11_STANDARD_RIFLE, IM:105, MICROHID, RADIO, FLASHBANG, MEDKIT, WEAPON_MANAGER_TABLET
+Max: 2
+Role: NTF_LIEUTENANT
+Probability: 25
+Ammo5: 150
+Ammo7: 300
+Ammo9: 100
+Broadcast: <i><b>You are the <u><color=#60D>Specialist</color></u>. Your task is to eliminate SCP threats.</b></i>
+```
