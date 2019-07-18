@@ -14,6 +14,8 @@ Cool, no more questions? If you have any, shot me a DM or just post it in plugin
 
 # Example classes
 
+**_Reminder:_** You don't need to place the Max, Probability, HP, broadcast, etc. values! They will use the default values as stated here --> https://github.com/RogerFK/MTFPlus#default-values
+
 `medic.txt` *by RogerFK (but literally everybody thought of this one hehe)*
 ```yaml
 Inventory: SENIOR_GUARD_KEYCARD, P90, RADIO, DISARMER, MEDKIT, MEDKIT, MEDKIT, MEDKIT
