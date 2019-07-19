@@ -1,4 +1,4 @@
-## Welcome to MTFPlus wiki! Here you may find out info about the plugin and example classes some users and I contributed. Feel free to contribute your own classes by any means!
+## Welcome to the MTFPlus wiki! Here you may find out info about the plugin and example classes some users and I contributed. Feel free to contribute your own classes by any means!
 
 ## Info about the plugin
 
