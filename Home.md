@@ -4,17 +4,19 @@
 
 **Q: Hey can I use DamagePerc-**
 
-A: Yes. You can even publish a plugin that uses it on every single role. Just mention you took it from me, even if it's somewhere a little bit hidden in the README.MD. Has a CC-BY-SA license so don't try anything sketchy.
+A: Yes. You can even publish a plugin that uses it on every single role. I don't even care if you mention me or not.
 
 **Q: It doesn't load any class!**
 
 A: Make sure every single class is in the MTFplus folder that was generated.
 
-Cool, no more questions? If you have any, shot me a DM or just post it in plugin-bugs or plugin-support in the [Smod2 Discord](https://discord.gg/8nvmMTr)
+Cool, no more questions? If you have any, shot me a DM or just post it in plugin-bugs or plugin-support in the [Smod2 Discord](https://discord.gg/8nvmMTr) or [in my own Discord.](https://discord.gg/xU8YK8C) 
 
 # Example classes
 
 **_Reminder:_** You don't need to place the Max, Probability, HP, broadcast, etc. values! They will use the default values as stated here --> https://github.com/RogerFK/MTFPlus#default-values
+
+**For lazy people**: [Every ItemType is listed here.](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists) You can also use numerical values, but since this gets reloaded each round and it gets loaded in the loading screen it shouldn't cause massive performance issues for potat PCs.
 
 `medic.txt` *by RogerFK (but literally everybody thought of this one hehe)*
 ```yaml
