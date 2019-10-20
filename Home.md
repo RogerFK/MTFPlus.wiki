@@ -27,15 +27,15 @@ Probability: 80
 `Demoman.txt` *by RogerFK*
 ```yaml
 Inventory: SENIOR_GUARD_KEYCARD, P90, RADIO, DISARMER, FRAG_GRENADE, FRAG_GRENADE, FRAG_GRENADE, FLASHBANG
-Probability: 50
 Broadcast: Time to blow up the <s>Facility</s> SCPs!
+Probability: 50
 HP: 130
 ```
 `Debugger` *by RogerFK*
 ```yaml
 Inventory: MTF_COMMANDER_KEYCARD, MP4, RADIO, MEDKIT, WEAPON_MANAGER_TABLET, WEAPON_MANAGER_TABLET, WEAPON_MANAGER_TABLET, WEAPON_MANAGER_TABLET
-Probability: 100
 Broadcast: Use your tablets to re-contain SCP-079!
+Probability: 100
 ```
 
 ## ItemManager classes (REQUIRES ITEMMANAGER)
@@ -72,11 +72,9 @@ HP: 150
 Inventory: MTF_COMMANDER_KEYCARD, E11_STANDARD_RIFLE, IM:105, MICROHID, RADIO, FLASHBANG, MEDKIT, WEAPON_MANAGER_TABLET
 Max: 2
 Role: NTF_LIEUTENANT
+Broadcast: <i><b>You are the <u><color=#60D>Specialist</color></u>. Your task is to eliminate SCP threats.</b></i>
 Probability: 25
 Ammo5: 150
 Ammo7: 300
 Ammo9: 100
-Broadcast: <i><b>You are the <u><color=#60D>Specialist</color></u>. Your task is to eliminate SCP threats.</b></i>
 ```
-
-***
